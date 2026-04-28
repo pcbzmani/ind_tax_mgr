@@ -1,0 +1,19 @@
+{
+  "name": "itr-filing-assistant",
+  "version": "1.0.0",
+  "description": "Indian Income Tax Return filing assistant — chat-style guide for FY 2025-26 / AY 2026-27",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo \"No build step required — static site\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "razorpay": "^2.9.4"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.36.0"
+  }
+}
